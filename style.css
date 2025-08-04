@@ -1,0 +1,147 @@
+body {
+  background-color: #f7fdf5;
+  font-size: 16px;
+  color: #333;
+
+}
+
+header {
+  background-color: #cdeac0;
+  padding: 10px;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1100px;
+}
+
+.logo {
+  font-size: 24px;
+  color: #4e7a53;
+}
+
+.navlik {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.navlik li {
+  padding: 0 10px;
+}
+
+.navlik a {
+  color: #2e5533;
+  font-size: 16px;
+}
+
+.h {
+  background-color: #e7f8e0;
+  padding: 60px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.ht h2 {
+  font-size: 24px;
+  color: #4e7a53;
+}
+
+.ht p {
+  max-width: 600px;
+  font-size: 16px;
+  margin-top: 20px;
+}
+
+.choix {
+  padding: 50px 20px;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 30px;
+}
+
+.card {
+  width: 280px;
+  background-color: white;
+  border: 1px solid #d4eac7;
+  padding: 15px;
+  margin-top: 20px;
+  margin-right: 20px;
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  border: 1px  #ccc;
+}
+
+.card h3 {
+  color: #4e7a53;
+  font-size: 18px;
+  margin-top: 10px;
+}
+
+.gallery {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+.gallery .card {
+  width: 250px;
+  background-color: #fff;
+  padding: 10px;
+  border: 1px solid #c4dfbd;
+  margin-top: 20px;
+  margin-right: 20px;
+}
+
+.gallery .card img {
+  width: 100%;
+  height: 180px;
+  border: 1px solid #ccc;
+}
+
+.commande {
+  background-color: #e6f5dd;
+  padding: 50px 20px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  max-width: 400px;
+  margin-top: 20px;
+}
+
+input, select, textarea, button {
+  padding: 10px;
+  border: 1px solid #ccc;
+  margin-top: 10px;
+}
+
+button {
+  background-color: #4e7a53;
+  color: white;
+  font-size: 16px;
+  border: 1px solid #3b5e40;
+  margin-top: 15px;
+}
+
+footer {
+  background-color: #cdeac0;
+  padding: 15px;
+  text-align: center;
+  font-size: 14px;
+  color: #2e5533;
+  margin-top: 40px;
+}

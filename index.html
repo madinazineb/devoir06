@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pâtisserie NELLY</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <h1 class="logo">Nelly Bakery</h1>
+      <ul class="nav-links">
+        <li><a href="#accueil">Accueil</a></li>
+        <li><a href="#apropos">À propos</a></li>
+        <li><a href="#galerie">Galerie</a></li>
+        <li><a href="#commande">Commande</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero" id="accueil">
+    <div class="hero-text">
+      <h2>Nelly,Un monde sucré rien que pour vous </h2>
+      <p> 
+      chaque douceur est faite avec soin, pour apporter un peu de bonheur dans votre journée. Entrez, sentez, goûtez… et laissez la magie opérer. </p>
+    </div>
+  </section>
+
+  
+  <section class="choix" id="apropos">
+    <h2> Ce qui rend Nelly unique ?</h2>
+    <div class="cards">
+      <div class="card">
+        <img src=" https://image.noelshack.com/fichiers/2025/31/7/1754252571-07040c94-7531-4c73-8567-de66e24a8e09.jpeg " alt="Ingrédients frais">
+        <h3>Fraicheur</h3>
+        <p>Nous utilisons uniquement des produits de qualité.</p>
+      </div>
+      <div class="card">
+        <img src=" https://image.noelshack.com/fichiers/2025/31/7/1754252581-219b88a1-d500-41f8-a52f-7e6417e82078.jpeg " alt="Fait maison">
+        <h3>Fait maison</h3>
+        <p>Chaque produit est préparé artisanalement.</p>
+      </div>
+      <div class="card">
+        <img src="https://image.noelshack.com/fichiers/2025/31/7/1754252690-c9cd44ce-b2e1-4363-a652-6d1333a3619c.jpeg " alt="Livraison rapide">
+        <h3>Livraison rapide</h3>
+        <p>Commandez en ligne et recevez vos Nellies chez vous.</p>
+      </div>
+    </div>
+  </section>
+
+    
+<h1>Nos Produits</h1>
+
+  <div class="gallery">
+    <div class="card">
+      <img src=" https://image.noelshack.com/fichiers/2025/32/1/1754314187-c775243d-dea3-4448-924d-113cc2563d2e.jpeg " alt="cookies">
+      <h3>Cookies</h3>
+    </div>
+
+    <div class="card">
+      <img src="https://image.noelshack.com/fichiers/2025/32/1/1754314029-d80c9cab-4291-45e7-a9ab-639557297762.jpeg "4 alt="dattes fourrees">
+      <h3>Dattes fourrees</h3>
+    </div>
+
+    <div class="card">
+      <img src="https://image.noelshack.com/fichiers/2025/32/1/1754314254-d9078a5b-0522-4ded-8a15-53a2abdc35b0.jpeg " alt="Macaron">
+      <h3>Macarons</h3>
+    </div>
+
+    <div class="card">
+      <img src=" https://image.noelshack.com/fichiers/2025/32/1/1754314021-bc3179f4-000a-4619-8f13-5c7a58f697b5.jpeg" alt="Cheesecake">
+      <h3>Cheesecake</h3>
+    </div>
+  </div>
+
+  </section>
+
+  <section class="commande" id="commande">
+    <h2>Passer une commande</h2>
+    <form>
+      <label for="nom">Nom :</label>
+      <input type="text" id="nom" required>
+
+      <label for="email">Email :</label>
+      <input type="email" id="email" required>
+
+      <label for="produit">Produit :</label>
+      <select id="produit">
+        <option>Macaron</option>
+        <option>dattes fourrees</option>
+        <option>Cheesecake</option>
+        <option>Cookies</option>
+      </select>
+
+      <label for="quantite">Quantité :</label>
+      <input type="number" id="quantite" min="1" required>
+
+      <label for="message">Message :</label>
+      <textarea id="message"></textarea>
+
+      <button type="submit">Commander</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 NELLY Créé par Maddy</p>
+  </footer>
+</body>
+</html>
